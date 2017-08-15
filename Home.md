@@ -5,9 +5,36 @@ Welcome to the LTE mirror wiki!
 ## 2. Synchronization 
 ## 3. Random Access procedure 
 # LTE frame structure
-## 1. FDD 
-## 2. TDD
-LTE data procedure
+## 1. Frequency Division Duplex(FDD)
+## 2. Time Division Duplex(TDD)
+# LTE data procedure
+## 1. Multiple access
+
+The multiple access scheme for the LTE physical layer is based on Orthogonal Frequency Division Multiplexing (OFDM) with a cyclic prefix (CP) in the downlink, and on Single-Carrier Frequency Division Multiple Access (SC-FDMA) with a cyclic prefix in the uplink and sidelink. To support transmission in paired and unpaired spectrum, two duplex modes are supported: Frequency Division Duplex (FDD), supporting full duplex and half duplex operation, and Time Division Duplex (TDD). 
+
+(Copy from Section 4.2.1 in 3GPP TS36201-e10)
+***
+## 2. channel coding and interleaving
+The channel coding scheme for transport blocks in LTE is Turbo Coding with a coding rate of R=1/3, two 8-state constituent encoders and a contention-free quadratic permutation polynomial (QPP) turbo code internal interleaver (except for downlink transport blocks in NB-IoT operation). 
+Before the turbo coding, transport blocks are segmented into byte aligned segments with a maximum information block size of **_6144_** bits. Error detection is supported by the use of **_24_** bit CRC. 
+
+(Copy from Section 4.2.3 in 3GPP TS36201-e10)
+***
 ## 1. TBS
-## 2. CBS
+
+
+## 2. Code Block Size (CBS)-(Code Block Segmentation and Code Block CRC attachement)
+
+The input bit sequence to the code block segmentation is denoted by , where B > 0. If B is larger than the maximum code block size Z, segmentation of the input bit sequence is performed and an additional CRC sequence of L = 24 bits is attached to each code block.  
+The maximum code block size is:
+-	Z = 6144.
+If the number of filler bits F calculated below is not 0, filler bits are added to the beginning of the first block. 
+
+Note that if B < 40, filler bits are added to the beginning of the code block. 
+
+Pseudo code as below:
+
+**_CB numbers = ceil [ (TBsize + 24bitsCRC) / (6144MaxCBS - 24bitsCRC) ]_**
+
+(Copy from section 5.2.1 in 3GPP TS36.212-880)
 
