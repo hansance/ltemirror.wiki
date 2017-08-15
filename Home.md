@@ -33,6 +33,11 @@ Modulation and Coding Scheme(MCS) is mapped from CQI. what is the mapping algori
 
 (Copy from Section 7.1.7.1 in 3GPP TS36213-880 Table 7.1.7.1)
 ***
+Transport Block Size(TBS) is mapped from MCS index.
+
+![](https://github.com/hansance/ltemirror/blob/master/TBS-Table.png)
+
+(Copy from Section 7.1.7.2.1 in 3GPP TS36213-880 Table 7.1.7.2.1)
 ## 2. Code Block Size (CBS)-(Code Block Segmentation and Code Block CRC attachement)
 
 The input bit sequence to the code block segmentation is denoted by , where B > 0. If B is larger than the maximum code block size Z, segmentation of the input bit sequence is performed and an additional CRC sequence of L = 24 bits is attached to each code block.  
