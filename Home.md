@@ -21,18 +21,31 @@ Before the turbo coding, transport blocks are segmented into byte aligned segmen
 (Copy from Section 4.2.3 in 3GPP TS36201-e10)
 ***
 ## 1. TBS
+How to determine Transport Block Size(TBS)?
+
+For example:
+if the data required to be transported is 4000bit and also UE report CQI is 7. how E-NB to determine the TBS?
+[_Answer_]:
+if CQI=7; then MCS=13(Mapping Algrithm is not known. **_TBD_**)
+Lookup Table 7.1.7.1, then TBS index=12.
+Lookup Table 7.1.7.2.1, then TBS=4136(it is closet to 4000bit), and PRB=18.
+To double check Code Rate(CR) again,
+
+### 1.1 CQI
 Channel Quality Indicate(CQI) is reported by UE to Base Station(BS)/Evolved NodeBase(E-NB).
 
 ![](https://github.com/hansance/ltemirror/blob/master/CQI-table.png)
 
 (Copy from section 7.2.3 in 3GPP TS36213-880 Table 7.2.3)
 ***
+### 1.2 MCS
 Modulation and Coding Scheme(MCS) is mapped from CQI. what is the mapping algorithm?(**_TBD_**)
 
 ![](https://github.com/hansance/ltemirror/blob/master/MCS-TBS-Mapping.png)
 
 (Copy from Section 7.1.7.1 in 3GPP TS36213-880 Table 7.1.7.1)
 ***
+### 1.3 TBS
 Transport Block Size(TBS) is mapped from MCS index.
 
 ![](https://github.com/hansance/ltemirror/blob/master/TBS-Table.png)
