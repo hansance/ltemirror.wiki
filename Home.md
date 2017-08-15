@@ -21,7 +21,17 @@ Before the turbo coding, transport blocks are segmented into byte aligned segmen
 (Copy from Section 4.2.3 in 3GPP TS36201-e10)
 ***
 ## 1. TBS
+Channel Quality Indicate(CQI) is reported by UE to Base Station(BS)/Evolved NodeBase(E-NB).
+
 ![](https://github.com/hansance/ltemirror/blob/master/CQI-table.png)
+
+(Copy from section 7.2.3 in 3GPP TS36213-880 Table 7.2.3)
+***
+Modulation and Coding Scheme(MCS) is mapped from CQI. what is the mapping algorithm?(**_TBD_**)
+
+![](https://github.com/hansance/ltemirror/blob/master/MCS-TBS-Mapping.png)
+
+(Copy from Section 7.1.7.1 in 3GPP TS36213-880 Table 7.1.7.1)
 ***
 ## 2. Code Block Size (CBS)-(Code Block Segmentation and Code Block CRC attachement)
 
