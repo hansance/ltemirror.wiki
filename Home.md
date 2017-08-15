@@ -21,8 +21,8 @@ Before the turbo coding, transport blocks are segmented into byte aligned segmen
 (Copy from Section 4.2.3 in 3GPP TS36201-e10)
 ***
 ## 1. TBS
-
-
+![](https://github.com/hansance/ltemirror/blob/master/CQI-table.png)
+***
 ## 2. Code Block Size (CBS)-(Code Block Segmentation and Code Block CRC attachement)
 
 The input bit sequence to the code block segmentation is denoted by , where B > 0. If B is larger than the maximum code block size Z, segmentation of the input bit sequence is performed and an additional CRC sequence of L = 24 bits is attached to each code block.  
