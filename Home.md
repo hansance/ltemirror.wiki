@@ -25,11 +25,12 @@ How to determine Transport Block Size(TBS)?
 
 For example:
 if the data required to be transported is 4000bit and also UE report CQI is 7. how E-NB to determine the TBS?
+
 [_Answer_]:
-if CQI=7; then MCS=13(Mapping Algrithm is not known. **_TBD_**)
-Lookup Table 7.1.7.1, then TBS index=12.
-Lookup Table 7.1.7.2.1, then TBS=4136(it is closet to 4000bit), and PRB=18.
-To double check Code Rate(CR) again,
+* if CQI=7; then MCS=13(Mapping Algrithm is not known. **_TBD_**)
+* Lookup Table 7.1.7.1, then TBS index=12.
+* Lookup Table 7.1.7.2.1, then TBS=4136(it is closet to 4000bit), and PRB=18.
+* To double check Code Rate(CR) again,
 
 ### 1.1 CQI
 Channel Quality Indicate(CQI) is reported by UE to Base Station(BS)/Evolved NodeBase(E-NB).
