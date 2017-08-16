@@ -1,5 +1,7 @@
 Welcome to the LTE mirror wiki!
 
+Please note: some pictures is copied from **_http://www.sharetechnote.com/_** and 3GPP TS36 series.
+
 # LTE procedure
 ## 1. Cell Search when Initial Synchronization
 Physical Cell Identities(PCI) is 504, and packed into 168 cell ID groups such that each cell ID group contains three sectors.
