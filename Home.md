@@ -8,6 +8,7 @@ Physical Cell Identities(PCI) is 504, and packed into 168 cell ID groups such th
 
 (Copy from section 6.11 in 3GPP TS36.211)
 ### 1.2 PSS(Primary Synchronization Signal)
+![](https://github.com/hansance/ltemirror/blob/master/LTE_PSS_SymbolGeneration_01.png)
 
 (Copy from Section 6.11.1 in 3GPP TS36.211)
 ### 1.3 SSS(Secondary Synchronization Signal)
