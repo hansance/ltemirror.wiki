@@ -14,6 +14,7 @@ Pay attention: **_l_** is 6.
 
 (Copy from Section 6.11.1 in 3GPP TS36.211)
 ### 1.3 SSS(Secondary Synchronization Signal)
+![](https://github.com/hansance/ltemirror/blob/master/LTE_SSS_SymbolGeneration_02.png)
 
 (Copy from Section 6.11.1 in 3GPP TS36.211)
 ***
