@@ -3,12 +3,14 @@ Welcome to the LTE mirror wiki!
 # LTE procedure
 ## 1. Cell Search when Initial Synchronization
 Physical Cell Identities(PCI) is 504, and packed into 168 cell ID groups such that each cell ID group contains three sectors.
+### 1.1 FDD frame structure
 ![](https://github.com/hansance/ltemirror/blob/master/PSS%20and%20SSS%20in%20FDD%20Frame%20structure.png)
+
 (Copy from section 6.11 in 3GPP TS36.211)
-### 1.1 PSS(Primary Synchronization Signal)
+### 1.2 PSS(Primary Synchronization Signal)
 
 (Copy from Section 6.11.1 in 3GPP TS36.211)
-### 1.2 SSS(Secondary Synchronization Signal)
+### 1.3 SSS(Secondary Synchronization Signal)
 
 (Copy from Section 6.11.1 in 3GPP TS36.211)
 ***
