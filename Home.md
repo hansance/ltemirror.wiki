@@ -17,6 +17,7 @@ Pay attention: **_l_** is 6.
 ![](https://github.com/hansance/ltemirror/blob/master/LTE_SSS_SymbolGeneration_01.png)
 ![](https://github.com/hansance/ltemirror/blob/master/LTE_SSS_SymbolGeneration_02.png)
 ![](https://github.com/hansance/ltemirror/blob/master/LTE_SSS_REMap_01.png)
+
 Pay attention: l is 5.
 
 (Copy from Section 6.11.1 in 3GPP TS36.211)
