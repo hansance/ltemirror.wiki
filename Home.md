@@ -1,26 +1,39 @@
 Welcome to the LTE mirror wiki!
 
 # LTE procedure
-## 1. Cell Search when initialization
-## 2. Synchronization 
+## 1. Cell Search when Initial Synchronization
+Physical Cell Identities(PCI) is 504, and packed into 168 cell ID groups such that each cell ID group contains three sectors.
+
+(Copy from section 6.11 in 3GPP TS36.211)
+### 1.1 PSS(Primary Synchronization Signal)
+
+(Copy from Section 6.11.1 in 3GPP TS36.211)
+### 1.2 SSS(Secondary Synchronization Signal)
+
+(Copy from Section 6.11.1 in 3GPP TS36.211)
+***
+## 2. Deriving System Information
+
 ## 3. Random Access procedure 
+
 # LTE frame structure
 ## 1. Frequency Division Duplex(FDD)
 ## 2. Time Division Duplex(TDD)
+
 # LTE data procedure
-## 1. Multiple access
+## 1 Multiple access
 
 The multiple access scheme for the LTE physical layer is based on Orthogonal Frequency Division Multiplexing (OFDM) with a cyclic prefix (CP) in the downlink, and on Single-Carrier Frequency Division Multiple Access (SC-FDMA) with a cyclic prefix in the uplink and sidelink. To support transmission in paired and unpaired spectrum, two duplex modes are supported: Frequency Division Duplex (FDD), supporting full duplex and half duplex operation, and Time Division Duplex (TDD). 
 
 (Copy from Section 4.2.1 in 3GPP TS36201-e10)
 ***
-## 2. channel coding and interleaving
+## 2 channel coding and interleaving
 The channel coding scheme for transport blocks in LTE is Turbo Coding with a coding rate of R=1/3, two 8-state constituent encoders and a contention-free quadratic permutation polynomial (QPP) turbo code internal interleaver (except for downlink transport blocks in NB-IoT operation). 
 Before the turbo coding, transport blocks are segmented into byte aligned segments with a maximum information block size of **_6144_** bits. Error detection is supported by the use of **_24_** bit CRC. 
 
 (Copy from Section 4.2.3 in 3GPP TS36201-e10)
 ***
-## 1. TBS
+## 2.1 TBS
 How to determine Transport Block Size(TBS)?
 
 For example:
@@ -32,27 +45,27 @@ if the data required to be transported is 4000bit and also UE report CQI is 7. h
 * Lookup Table 7.1.7.2.1, then TBS=4136(it is closet to 4000bit), and PRB=18.
 * To double check Code Rate(CR) again,
 
-### 1.1 CQI
+### 2.1.1 CQI
 Channel Quality Indicate(CQI) is reported by UE to Base Station(BS)/Evolved NodeBase(E-NB).
 
 ![](https://github.com/hansance/ltemirror/blob/master/CQI-table.png)
 
 (Copy from section 7.2.3 in 3GPP TS36213-880 Table 7.2.3)
 ***
-### 1.2 MCS
+### 2.1.2 MCS
 Modulation and Coding Scheme(MCS) is mapped from CQI. what is the mapping algorithm?(**_TBD_**)
 
 ![](https://github.com/hansance/ltemirror/blob/master/MCS-TBS-Mapping.png)
 
 (Copy from Section 7.1.7.1 in 3GPP TS36213-880 Table 7.1.7.1)
 ***
-### 1.3 TBS
+### 2.1.3 TBS
 Transport Block Size(TBS) is mapped from MCS index.
 
 ![](https://github.com/hansance/ltemirror/blob/master/TBS-Table.png)
 
 (Copy from Section 7.1.7.2.1 in 3GPP TS36213-880 Table 7.1.7.2.1)
-## 2. Code Block Size (CBS)-(Code Block Segmentation and Code Block CRC attachement)
+## 2.2 Code Block Size (CBS)-(Code Block Segmentation and Code Block CRC attachement)
 
 The input bit sequence to the code block segmentation is denoted by , where B > 0. If B is larger than the maximum code block size Z, segmentation of the input bit sequence is performed and an additional CRC sequence of L = 24 bits is attached to each code block.  
 The maximum code block size is:
