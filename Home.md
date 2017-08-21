@@ -1,9 +1,13 @@
 Welcome to the LTE mirror wiki!
 
 Please note: refers to 3GPP TS36 series.
+
 Please refer to:
+
    Share technology note     : **_http://www.sharetechnote.com/_**
+
    LTE frame generation      : **_http://dhagle.in/LTE_** 
+
    Cornell University Library: **_https://arxiv.org/_**.
 
 # LTE procedure
