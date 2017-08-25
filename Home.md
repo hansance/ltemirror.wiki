@@ -4,9 +4,15 @@ Please note: refers to 3GPP TS36 series.
 
 Please refer to:
 
+   Book for LTE evolution    : **_<Wiley.LTE.The.UMTS.Long.Term.Evolution.From.Theory.to.Practice.2nd>_**
+
+   Book for 4G LTE/LTE-A     : **_<4G LTE/LTE-Advanced for Mobile Broadband>_**
+
    Share technology note     : **_http://www.sharetechnote.com/_**
 
    LTE frame generation      : **_http://dhagle.in/LTE_** 
+
+   Quora in LTE University   : **_http://lteuniversity.com/ask_the_expert/default.aspx**
 
    Cornell University Library: **_https://arxiv.org/_**.
 
