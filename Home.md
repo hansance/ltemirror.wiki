@@ -18,6 +18,8 @@ Please refer to:
 ## 1. Cell Search when Initial Synchronization
 Physical Cell Identities(PCI) is 504, and packed into 168 cell ID groups such that each cell ID group contains three sectors.
 ### 1.1 FDD frame structure
+![FDD downlink frame](https://github.com/hansance/ltemirror/blob/master/FDD_DL_FrameStructure_Symbols.PNG)
+![FDD downlink symbol](https://github.com/hansance/ltemirror/blob/master/36_211_Fig4_1_1_FDD_DL_FrameStructure.PNG)
 ![](https://github.com/hansance/ltemirror/blob/master/PSS%20and%20SSS%20in%20FDD%20Frame%20structure.png)
 
 (refers to section 6.11 in 3GPP TS36.211)
