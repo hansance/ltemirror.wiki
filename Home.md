@@ -12,6 +12,8 @@ Please refer to:
 
    Quora in LTE University   : **_http://lteuniversity.com/ask_the_expert/default.aspx**
 
+   Quora in Research gate    : **_https://www.researchgate.net/home_**
+
    Cornell University Library: **_https://arxiv.org/_**.
 
 # LTE procedure
